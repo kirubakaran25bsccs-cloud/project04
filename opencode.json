@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "skills": ["./Common-Template/setup/.agents/skills"],
+  "instructions": ["Common-Template/setup/AGENTS.md"],
+  "commands": {
+    "commit": {
+      "description": "Commit staged files with the progression CHANGELOG workflow and push to origin",
+      "template": "{file:Common-Template/setup/COMMIT_COMMAND.md}"
+    }
+  }
+}
